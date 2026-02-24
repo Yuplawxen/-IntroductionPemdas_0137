@@ -12,5 +12,8 @@ int main (){ //mulai
     cout << "masukkan lebar = ";
     cin >> l;
 
-    
+    //langkah 4
+    luas = p * l;
+
+   
 } //selesai 
